@@ -1,4 +1,4 @@
-# Web3 Trading Data Science Assignment
+# Web3 Trading
 
 This project analyzes the relationship between trader behavior and market sentiment using historical trading data and the Fear & Greed Index.
 
